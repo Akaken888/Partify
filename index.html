@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partify – Make Every Birthday Unforgettable!</title>
+  <meta name="description" content="Partify adalah Event Organizer khusus pesta ulang tahun. Dekorasi, catering, hiburan, dan lebih banyak lagi." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+<!-- ============================= NAVBAR ============================= -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo" aria-label="Partify Home">
+        <span>🎉</span> Partify
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Your Party 🎈</a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="booking.html">Booking</a>
+      <a href="about.html">About Us</a>
+      <a href="booking.html" class="btn btn-primary">Book Your Party 🎈</a>
+    </nav>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============================= HERO ============================= -->
+<section class="hero-section" aria-labelledby="heroHeading">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content fade-in-up">
+        <span class="hero-tag">🎊 #1 Birthday Event Organizer</span>
+        <h1 class="hero-title" id="heroHeading">
+          Make Every Birthday <span class="highlight">Unforgettable!</span>
+        </h1>
+        <p class="hero-subtitle">
+          Let Partify turn your special day into a magical celebration.
+          We handle everything, so you can enjoy every moment.
+        </p>
+        <div class="hero-actions">
+          <a href="packages.html" class="btn btn-primary btn-lg">Explore Our Packages 🎁</a>
+          <a href="booking.html" class="btn btn-secondary btn-lg">Book Your Party</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <span class="hero-stat-num">500+</span>
+            <span class="hero-stat-label">Events Organized</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">98%</span>
+            <span class="hero-stat-label">Happy Clients</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">3+</span>
+            <span class="hero-stat-label">Package Options</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <div class="hero-visual">🎂</div>
+        <span class="hero-deco">🎈</span>
+        <span class="hero-deco">🎊</span>
+        <span class="hero-deco">⭐</span>
+        <span class="hero-deco">🎁</span>
+        <span class="hero-deco">🎀</span>
+        <span class="hero-deco">🌟</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SERVICES PREVIEW ============================= -->
+<section class="section" aria-labelledby="servicesHeading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our Services</span>
+      <h2 class="section-title" id="servicesHeading">Everything You Need for the Perfect Party</h2>
+      <p class="section-subtitle">Dari dekorasi hingga dokumentasi, kami siap mewujudkan pesta impian Anda.</p>
+    </div>
+
+    <!-- Services loaded from JSON via JS -->
+    <div class="services-grid" id="servicesPreviewGrid">
+      <div class="loading-state">
+        <div class="spinner-ring"></div>
+        <span>Memuat layanan...</span>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top:2.5rem;">
+      <a href="services.html" class="btn btn-secondary">Lihat Semua Layanan →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PACKAGES PREVIEW ============================= -->
+<section class="section" style="background:var(--color-bg-soft);" aria-labelledby="packagesHeading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our Packages</span>
+      <h2 class="section-title" id="packagesHeading">Choose Your Perfect Package</h2>
+      <p class="section-subtitle">Pilih paket sesuai kebutuhan dan budget Anda. Semua sudah termasuk koordinasi penuh dari tim Partify.</p>
+    </div>
+
+    <!-- Packages loaded from JSON via JS -->
+    <div class="packages-grid" id="packagesPreviewGrid">
+      <div class="loading-state">
+        <div class="spinner-ring"></div>
+        <span>Memuat paket...</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= WHY CHOOSE ============================= -->
+<section class="section" aria-labelledby="whyHeading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Why Partify?</span>
+      <h2 class="section-title" id="whyHeading">Kenapa Harus Pilih Partify?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-icon">✨</div>
+        <h4>Creative Party Concept</h4>
+        <p>Konsep pesta kreatif yang disesuaikan dengan kepribadian dan tema impian Anda.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">👑</div>
+        <h4>Professional Event Team</h4>
+        <p>Tim profesional berpengalaman yang siap memastikan acara berjalan sempurna.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">💰</div>
+        <h4>Flexible Budget</h4>
+        <p>Tersedia pilihan paket mulai Rp500.000 agar pesta spesial bisa dinikmati semua kalangan.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">😊</div>
+        <h4>Hassle-Free Planning</h4>
+        <p>Kami urus semua detail, Anda cukup menikmati momen bersama orang tersayang.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">🎯</div>
+        <h4>Personalized Experience</h4>
+        <p>Setiap acara dirancang unik dan personal, bukan template generik.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TESTIMONIALS ============================= -->
+<section class="section" style="background:var(--color-bg-soft);" aria-labelledby="testimonialsHeading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title" id="testimonialsHeading">Apa Kata Klien Kami?</h2>
+      <p class="section-subtitle">Kepuasan klien adalah prioritas utama kami.</p>
+    </div>
+
+    <!-- Testimonials loaded from JSON via JS -->
+    <div class="testimonials-grid" id="testimonialsGrid">
+      <div class="loading-state">
+        <div class="spinner-ring"></div>
+        <span>Memuat testimoni...</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CTA ============================= -->
+<section class="cta-section" aria-labelledby="ctaHeading">
+  <div class="container" style="position:relative;z-index:1;">
+    <h2 id="ctaHeading">Ready to Create Your Dream Birthday? 🎉</h2>
+    <p>Hubungi kami sekarang dan biarkan Partify mewujudkan pesta yang tidak akan pernah terlupakan.</p>
+    <div class="cta-actions">
+      <a href="booking.html" class="btn btn-white btn-lg">Start Planning Now</a>
+      <a href="packages.html" class="btn btn-outline-white btn-lg">View Packages</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span>🎉</span> Partify</div>
+        <p class="footer-desc">Event Organizer khusus ulang tahun. Kami wujudkan setiap momen perayaan menjadi kenangan indah yang tak terlupakan.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👍</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Birthday Decoration</a></li>
+          <li><a href="services.html">Catering</a></li>
+          <li><a href="services.html">Entertainment</a></li>
+          <li><a href="services.html">Photography</a></li>
+          <li><a href="services.html">Event Coordinator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact">
+          <span>📍 Jl. Pesta Bahagia No. 1, Jakarta</span>
+          <span>📞 +62 812-3456-7890</span>
+          <span>✉️ hello@partify.id</span>
+          <span>⏰ Senin–Sabtu, 09.00–18.00</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Partify. All rights reserved.</p>
+      <p>Made with 💜 for every birthday celebration</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================= AI CHATBOT ============================= -->
+<!-- Trigger Button -->
+<button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Party Assistant" aria-expanded="false">
+  🤖
+  <span class="trigger-tooltip">Partify AI 🎉</span>
+  <span class="trigger-badge" id="chatBadge" aria-hidden="true">1</span>
+</button>
+
+<!-- Chat Window -->
+<div class="chatbot-window" id="chatbotWindow" role="dialog" aria-modal="true" aria-label="Partify AI Party Assistant">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🎊</div>
+    <div class="chatbot-header-info">
+      <h4>Partify AI Party Assistant</h4>
+      <div class="chatbot-status">
+        <span class="status-dot"></span>
+        <span>Online – siap membantu!</span>
+      </div>
+    </div>
+    <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">✕</button>
+  </div>
+
+  <div class="chatbot-messages" id="chatbotMessages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+  <div class="quick-prompts" id="quickPromptsArea">
+    <button class="quick-prompt-btn" data-prompt="Rekomendasikan paket untuk saya">📦 Recommend a package</button>
+    <button class="quick-prompt-btn" data-prompt="Berikan ide tema ulang tahun">🎨 Birthday theme ideas</button>
+    <button class="quick-prompt-btn" data-prompt="Hitung estimasi biaya saya">💰 Calculate my budget</button>
+    <button class="quick-prompt-btn" data-prompt="Apa saja layanan yang tersedia di Partify?">🛎️ What services do you offer?</button>
+  </div>
+
+  <div class="chatbot-input-area">
+    <textarea
+      class="chatbot-input"
+      id="chatbotInput"
+      placeholder="Ketik pesan Anda..."
+      rows="1"
+      aria-label="Message input"
+    ></textarea>
+    <button class="chatbot-send" id="chatbotSend" aria-label="Send message" disabled>➤</button>
+  </div>
+  <div class="chatbot-footer">Powered by <a href="#" target="_blank" rel="noopener">Langflow AI</a></div>
+</div>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

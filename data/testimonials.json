@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Rani Wijaya",
+    "rating": 5,
+    "review": "Partify membuat ulang tahun anak saya jadi luar biasa! Dekorasi unicorn-nya cantik banget dan timnya sangat ramah. Saya tinggal menikmati momen bersama keluarga.",
+    "eventType": "Kids Birthday — Unicorn Theme"
+  },
+  {
+    "id": 2,
+    "name": "Dimas Prasetyo",
+    "rating": 5,
+    "review": "Awalnya ragu karena budget terbatas, tapi paket Sweet Party lengkap sekali. Koordinator acaranya profesional, tamu saya semua terkesan. Recommended!",
+    "eventType": "17th Birthday — Sweet Party Package"
+  },
+  {
+    "id": 3,
+    "name": "Anisa Rahman",
+    "rating": 4,
+    "review": "Booking-nya gampang, form di websitenya jelas, dan estimasi biayanya transparan. Hasil dekorasi pastel-nya persis seperti moodboard. Akan pakai lagi tahun depan.",
+    "eventType": "21st Birthday — Pastel Garden Theme"
+  },
+  {
+    "id": 4,
+    "name": "Budi Santoso",
+    "rating": 5,
+    "review": "Paket Luxury Party benar-benar worth it. Fotografer dan MC-nya profesional, anak saya dan teman-temannya senang sekali. Semua terdokumentasi dengan indah.",
+    "eventType": "Kids Birthday — Luxury Party Package"
+  }
+]

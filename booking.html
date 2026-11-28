@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking – Partify Birthday EO</title>
+  <meta name="description" content="Booking pesta ulang tahun bersama Partify. Pilih paket, isi data, dan kami siap mewujudkan pesta impian Anda." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo"><span>🎉</span> Partify</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="booking.html" class="active">Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Your Party 🎈</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="about.html">About Us</a>
+      <a href="booking.html" class="btn btn-primary">Book Your Party 🎈</a>
+    </nav>
+  </div>
+</nav>
+
+<main>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="bookingPageHeading">
+  <div class="container">
+    <span class="section-tag">Booking</span>
+    <h1 id="bookingPageHeading">Book Your Dream Party 🎉</h1>
+    <p>Isi formulir di bawah dan tim Partify akan menghubungi Anda dalam 1×24 jam.</p>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="section" aria-labelledby="bookingFormHeading">
+  <div class="container">
+    <div class="booking-layout">
+
+      <!-- Form -->
+      <div class="booking-form-wrap">
+        <h2 id="bookingFormHeading" style="margin-bottom:1.75rem;font-size:1.4rem;">Detail Booking</h2>
+        <form id="bookingForm" novalidate>
+
+          <!-- Section: Personal Info -->
+          <p class="form-section-title">👤 Informasi Personal</p>
+
+          <div class="form-group">
+            <label for="fullName" class="form-label">Nama Lengkap <span class="required">*</span></label>
+            <input type="text" id="fullName" name="fullName" class="form-control" placeholder="Masukkan nama lengkap Anda" required />
+            <span class="form-error" id="fullNameError"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email" class="form-label">Email <span class="required">*</span></label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="email@contoh.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone" class="form-label">Nomor Telepon <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="08xx-xxxx-xxxx" required />
+              <span class="form-error" id="phoneError"></span>
+            </div>
+          </div>
+
+          <!-- Section: Event Info -->
+          <p class="form-section-title">🎂 Informasi Acara</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="birthdayPerson" class="form-label">Nama Yang Berulang Tahun <span class="required">*</span></label>
+              <input type="text" id="birthdayPerson" name="birthdayPerson" class="form-control" placeholder="Nama yang berulang tahun" required />
+              <span class="form-error" id="birthdayPersonError"></span>
+            </div>
+            <div class="form-group">
+              <label for="birthdayAge" class="form-label">Usia <span class="required">*</span></label>
+              <input type="number" id="birthdayAge" name="birthdayAge" class="form-control" placeholder="Misal: 7" min="1" max="120" required />
+              <span class="form-error" id="birthdayAgeError"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="eventDate" class="form-label">Tanggal Acara <span class="required">*</span></label>
+              <input type="date" id="eventDate" name="eventDate" class="form-control" required />
+              <span class="form-error" id="eventDateError"></span>
+            </div>
+            <div class="form-group">
+              <label for="eventTime" class="form-label">Waktu Acara <span class="required">*</span></label>
+              <input type="time" id="eventTime" name="eventTime" class="form-control" required />
+              <span class="form-error" id="eventTimeError"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="eventLocation" class="form-label">Lokasi Acara <span class="required">*</span></label>
+            <input type="text" id="eventLocation" name="eventLocation" class="form-control" placeholder="Alamat lengkap venue acara" required />
+            <span class="form-error" id="eventLocationError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="guestCount" class="form-label">Jumlah Tamu <span class="required">*</span></label>
+            <input type="number" id="guestCount" name="guestCount" class="form-control" placeholder="Misal: 50" min="1" required />
+            <span class="form-error" id="guestCountError"></span>
+          </div>
+
+          <!-- Section: Package Selection -->
+          <p class="form-section-title">📦 Pilih Paket</p>
+          <span class="form-error" id="packageError" style="display:block;margin-bottom:.75rem;"></span>
+
+          <div class="package-radio-grid" id="packageRadioGrid">
+            <!-- Generated by JS from packages.json -->
+            <div class="loading-state" style="grid-column:1/-1;padding:1.5rem 0;">
+              <div class="spinner-ring"></div>
+            </div>
+          </div>
+
+          <!-- Section: Additional Services -->
+          <p class="form-section-title">➕ Layanan Tambahan</p>
+          <div class="additional-grid-booking">
+            <label class="addon-checkbox" for="addonDecoration">
+              <input type="checkbox" id="addonDecoration" name="addons" value="extra_decoration" data-price="200000" />
+              <div>
+                <div class="addon-name">🎈 Extra Decoration</div>
+                <div class="addon-price">+Rp200.000</div>
+              </div>
+            </label>
+            <label class="addon-checkbox" for="addonCatering">
+              <input type="checkbox" id="addonCatering" name="addons" value="extra_catering" data-price="300000" />
+              <div>
+                <div class="addon-name">🍽️ Extra Catering</div>
+                <div class="addon-price">+Rp300.000</div>
+              </div>
+            </label>
+            <label class="addon-checkbox" for="addonPhoto">
+              <input type="checkbox" id="addonPhoto" name="addons" value="photography" data-price="300000" />
+              <div>
+                <div class="addon-name">📸 Photography</div>
+                <div class="addon-price">+Rp300.000</div>
+              </div>
+            </label>
+            <label class="addon-checkbox" for="addonEntertain">
+              <input type="checkbox" id="addonEntertain" name="addons" value="entertainment" data-price="400000" />
+              <div>
+                <div class="addon-name">🎪 Entertainment</div>
+                <div class="addon-price">+Rp400.000</div>
+              </div>
+            </label>
+            <label class="addon-checkbox" for="addonCake">
+              <input type="checkbox" id="addonCake" name="addons" value="custom_cake" data-price="350000" />
+              <div>
+                <div class="addon-name">🎂 Custom Birthday Cake</div>
+                <div class="addon-price">+Rp350.000</div>
+              </div>
+            </label>
+          </div>
+
+          <!-- Section: Additional Request -->
+          <p class="form-section-title">✏️ Permintaan Khusus</p>
+          <div class="form-group">
+            <label for="specialRequest" class="form-label">Permintaan Khusus (Opsional)</label>
+            <textarea id="specialRequest" name="specialRequest" class="form-control" placeholder="Tuliskan tema, warna favorit, atau kebutuhan khusus lainnya..."></textarea>
+          </div>
+
+          <!-- Section: Budget -->
+          <p class="form-section-title">💰 Budget Anda</p>
+          <div class="form-group">
+            <label for="budget" class="form-label">Total Budget (Rp) <span class="required">*</span></label>
+            <input type="number" id="budget" name="budget" class="form-control" placeholder="Misal: 1500000" min="0" required />
+            <span class="form-error" id="budgetFormError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg" style="margin-top:1.5rem;">
+            🎉 Konfirmasi Booking
+          </button>
+        </form>
+      </div>
+
+      <!-- Booking Summary Sidebar -->
+      <aside class="booking-summary" aria-label="Ringkasan booking">
+        <h3>📋 Ringkasan Booking</h3>
+
+        <div class="summary-row">
+          <span class="label">Nama</span>
+          <span class="value" id="sumName">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Tanggal Acara</span>
+          <span class="value" id="sumDate">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Lokasi</span>
+          <span class="value" id="sumLocation">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Jumlah Tamu</span>
+          <span class="value" id="sumGuests">—</span>
+        </div>
+
+        <hr class="divider" style="margin:1rem 0;" />
+
+        <div class="summary-row">
+          <span class="label">Paket</span>
+          <span class="value" id="sumPackage">Belum dipilih</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Harga Paket</span>
+          <span class="value" id="sumPackagePrice">Rp0</span>
+        </div>
+
+        <div id="addonsSummaryList">
+          <!-- Addon rows appended by JS -->
+        </div>
+
+        <div class="summary-row summary-total">
+          <span class="label">Total Estimasi</span>
+          <span class="value" id="sumTotal">Rp0</span>
+        </div>
+
+        <p style="font-size:.78rem;color:var(--color-text-light);margin-top:1rem;text-align:center;">
+          * Estimasi biaya. Harga final dikonfirmasi oleh tim Partify.
+        </p>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- BOOKING CONFIRMATION MODAL -->
+<div class="modal-overlay" id="confirmationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-icon">🎉</div>
+      <h2 id="modalTitle">Booking Berhasil!</h2>
+      <p>Tim Partify akan menghubungi Anda dalam 1×24 jam untuk konfirmasi detail acara.</p>
+      <span class="booking-id" id="modalBookingId">PTY-2026-XXX</span>
+    </div>
+
+    <div class="modal-details" id="modalDetails">
+      <!-- Detail rows rendered by JS -->
+    </div>
+
+    <div class="summary-row summary-total" style="margin:0 0 .5rem;">
+      <span class="label" style="font-weight:700;">Total Estimasi</span>
+      <span class="value" id="modalTotal" style="font-family:'Poppins',sans-serif;font-size:1.3rem;color:var(--color-primary-dark);font-weight:700;">Rp0</span>
+    </div>
+
+    <div style="background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.2);border-radius:12px;padding:.9rem 1.1rem;text-align:center;margin:.75rem 0;">
+      <span style="color:var(--color-success);font-size:.9rem;font-weight:600;">✅ Status: Pending – Menunggu konfirmasi tim Partify</span>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="downloadSummaryBtn">⬇️ Download Summary</button>
+      <button class="btn btn-secondary" id="bookAnotherBtn">🔄 Book Another</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span>🎉</span> Partify</div>
+        <p class="footer-desc">Event Organizer khusus ulang tahun. Kami wujudkan setiap momen menjadi kenangan indah.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👍</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Birthday Decoration</a></li>
+          <li><a href="services.html">Catering</a></li>
+          <li><a href="services.html">Entertainment</a></li>
+          <li><a href="services.html">Photography</a></li>
+          <li><a href="services.html">Event Coordinator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact">
+          <span>📍 Jl. Pesta Bahagia No. 1, Jakarta</span>
+          <span>📞 +62 812-3456-7890</span>
+          <span>✉️ hello@partify.id</span>
+          <span>⏰ Senin–Sabtu, 09.00–18.00</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Partify. All rights reserved.</p>
+      <p>Made with 💜 for every birthday celebration</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Chatbot -->
+<button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Party Assistant" aria-expanded="false">
+  🤖<span class="trigger-tooltip">Partify AI 🎉</span>
+</button>
+<div class="chatbot-window" id="chatbotWindow" role="dialog" aria-modal="true" aria-label="Partify AI Party Assistant">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🎊</div>
+    <div class="chatbot-header-info">
+      <h4>Partify AI Party Assistant</h4>
+      <div class="chatbot-status"><span class="status-dot"></span><span>Online</span></div>
+    </div>
+    <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">✕</button>
+  </div>
+  <div class="chatbot-messages" id="chatbotMessages" role="log" aria-live="polite"></div>
+  <div class="quick-prompts" id="quickPromptsArea">
+    <button class="quick-prompt-btn" data-prompt="Rekomendasikan paket untuk saya">📦 Recommend a package</button>
+    <button class="quick-prompt-btn" data-prompt="Bagaimana cara melakukan booking?">📝 How to book?</button>
+    <button class="quick-prompt-btn" data-prompt="Hitung estimasi biaya saya">💰 Calculate my budget</button>
+  </div>
+  <div class="chatbot-input-area">
+    <textarea class="chatbot-input" id="chatbotInput" placeholder="Ketik pesan Anda..." rows="1" aria-label="Message input"></textarea>
+    <button class="chatbot-send" id="chatbotSend" aria-label="Send message" disabled>➤</button>
+  </div>
+  <div class="chatbot-footer">Powered by <a href="#" rel="noopener">Langflow AI</a></div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/booking.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

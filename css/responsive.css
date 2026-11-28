@@ -1,0 +1,117 @@
+/* ============================================================
+   Partify – responsive.css
+   Media Queries: 1024px, 768px, 425px, 375px
+   ============================================================ */
+
+/* ===== Laptop / Small Desktop ===== */
+@media (max-width: 1024px) {
+  .hero-inner          { gap: 2rem; }
+  .hero-visual         { font-size: 5.5rem; }
+  .services-grid       { grid-template-columns: repeat(2, 1fr); }
+  .packages-grid       { grid-template-columns: repeat(3, 1fr); }
+  .why-grid            { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid         { grid-template-columns: 1fr 1fr; }
+  .team-grid           { grid-template-columns: repeat(2, 1fr); }
+  .services-full-grid  { grid-template-columns: repeat(2, 1fr); }
+  .booking-layout      { grid-template-columns: 1fr 320px; }
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 768px) {
+  /* Nav */
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+
+  /* Hero */
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-content { max-width: 100%; }
+  .hero-subtitle { margin: 0 auto 2rem; }
+  .hero-actions  { justify-content: center; }
+  .hero-stats    { justify-content: center; }
+  .hero-illustration { order: -1; }
+  .hero-visual   { max-width: 280px; font-size: 4.5rem; margin: 0 auto; }
+
+  /* Grids */
+  .services-grid       { grid-template-columns: 1fr; }
+  .packages-grid       { grid-template-columns: 1fr; gap: 2rem; }
+  .why-grid            { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid   { grid-template-columns: 1fr; }
+  .footer-grid         { grid-template-columns: 1fr; gap: 1.5rem; }
+  .services-full-grid  { grid-template-columns: 1fr; }
+  .about-grid          { grid-template-columns: 1fr; }
+  .team-grid           { grid-template-columns: repeat(2, 1fr); }
+  .values-grid         { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+
+  /* Booking */
+  .booking-layout      { grid-template-columns: 1fr; }
+  .booking-summary     { position: static; }
+  .package-radio-grid  { grid-template-columns: 1fr; }
+  .additional-grid-booking { grid-template-columns: 1fr; }
+  .form-row            { grid-template-columns: 1fr; }
+  .budget-input-wrap   { flex-direction: column; }
+
+  /* Section */
+  .section { padding: 3.5rem 0; }
+  .page-hero { padding: 4rem 0 2.5rem; }
+
+  /* Why */
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 425px) {
+  /* Base */
+  h1 { font-size: 1.9rem; }
+  h2 { font-size: 1.5rem; }
+  .container { padding: 0 1rem; }
+
+  /* Nav */
+  .navbar { padding: .75rem 0; }
+  .navbar-logo { font-size: 1.2rem; }
+
+  /* Hero */
+  .hero-visual { font-size: 3.5rem; max-width: 220px; }
+  .hero-deco   { font-size: 1.4rem; }
+
+  /* Cards */
+  .card             { padding: 1.25rem; }
+  .package-card     { padding: 1.5rem; }
+  .booking-form-wrap{ padding: 1.5rem; }
+  .booking-summary  { padding: 1.25rem; }
+  .modal            { padding: 1.75rem 1.25rem; }
+
+  /* Why */
+  .why-grid { grid-template-columns: 1fr; }
+
+  /* Team */
+  .team-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Buttons */
+  .hero-actions .btn { width: 100%; justify-content: center; }
+  .modal-actions     { flex-direction: column; }
+  .modal-actions .btn{ flex: unset; width: 100%; }
+
+  /* Summary */
+  .summary-total .value { font-size: 1.1rem; }
+
+  /* Comparison table hint */
+  .comparison-table-wrap::before {
+    content: "← Geser untuk melihat semua →";
+    display: block;
+    text-align: center;
+    font-size: .78rem;
+    color: var(--color-text-light);
+    padding: .5rem;
+  }
+}
+
+/* ===== Extra Small Mobile ===== */
+@media (max-width: 375px) {
+  h1 { font-size: 1.7rem; }
+  .hero-visual { max-width: 180px; font-size: 3rem; }
+  .navbar-logo span { display: none; }
+}

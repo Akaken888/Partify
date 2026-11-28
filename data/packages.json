@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "slug": "basic",
+    "name": "Basic Party",
+    "price": 500000,
+    "badge": null,
+    "description": "Simple and fun birthday celebration for an intimate moment with your closest people.",
+    "features": [
+      "Simple birthday decoration",
+      "Birthday banner",
+      "Basic balloons",
+      "Cake table decoration",
+      "Event planning basic"
+    ],
+    "serviceCount": 5,
+    "bestFor": "Perayaan sederhana dan intim",
+    "comparison": {
+      "Decoration": "Basic",
+      "Birthday Cake": "—",
+      "Catering": "—",
+      "Entertainment": "—",
+      "Photography": "—",
+      "Event Coordinator": "Basic"
+    }
+  },
+  {
+    "id": 2,
+    "slug": "sweet",
+    "name": "Sweet Party",
+    "price": 1000000,
+    "badge": "Popular",
+    "description": "A memorable birthday celebration with premium touches that make the day extra special.",
+    "features": [
+      "Premium birthday decoration",
+      "Balloon arrangement",
+      "Birthday backdrop",
+      "Birthday cake",
+      "Basic catering",
+      "Event coordinator"
+    ],
+    "serviceCount": 6,
+    "bestFor": "Perayaan spesial dengan sentuhan premium",
+    "comparison": {
+      "Decoration": "Premium",
+      "Birthday Cake": "Included",
+      "Catering": "Basic",
+      "Entertainment": "—",
+      "Photography": "—",
+      "Event Coordinator": "Included"
+    }
+  },
+  {
+    "id": 3,
+    "slug": "luxury",
+    "name": "Luxury Party",
+    "price": 2000000,
+    "badge": null,
+    "description": "Premium birthday experience with full service, entertainment, and professional documentation.",
+    "features": [
+      "Premium themed decoration",
+      "Custom backdrop",
+      "Premium balloon arrangement",
+      "Birthday cake",
+      "Catering",
+      "Entertainment",
+      "Professional event coordinator",
+      "Photography documentation"
+    ],
+    "serviceCount": 8,
+    "bestFor": "Pesta mewah tanpa repot",
+    "comparison": {
+      "Decoration": "Custom Premium",
+      "Birthday Cake": "Included",
+      "Catering": "Premium",
+      "Entertainment": "Included",
+      "Photography": "Included",
+      "Event Coordinator": "Professional"
+    }
+  }
+]
