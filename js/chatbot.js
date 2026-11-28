@@ -26,9 +26,9 @@ const LANGFLOW_CONFIG = {
   // Ganti dengan URL endpoint Langflow Anda atau Vercel function
   // Contoh Langflow Cloud: "https://api.langflow.astra.datastax.com/lf/<ID>/api/v1/run/<FLOW_ID>"
   // Contoh Vercel proxy   : "/api/chat"
-  apiUrl: "",                    // ← KOSONGKAN jika belum ada endpoint (akan pakai fallback)
-  flowId: "",                    // Flow ID dari Langflow
-  langflowId: "",                // Langflow Instance ID (untuk cloud)
+  apiUrl: "/api/chat",                    // ← KOSONGKAN jika belum ada endpoint (akan pakai fallback)
+  flowId: "ac7fb1ce-2e7b-4dd6-b204-5d58148ab31d",                    // Flow ID dari Langflow
+  langflowId: "",  
 
   // Header – API Key jangan ditaruh di sini untuk produksi!
   // Gunakan environment variable di backend/serverless function.
