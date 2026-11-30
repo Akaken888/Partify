@@ -113,7 +113,9 @@ async function loadServicesPreview() {
 
     grid.innerHTML = preview.map(service => `
       <div class="service-card">
-        <div class="service-card-icon" aria-hidden="true">${service.icon}</div>
+        <div class="service-card-img-wrap">
+          <img src="${service.image}" alt="${service.name}" class="service-card-img" loading="lazy" />
+        </div>
         <h4>${service.name}</h4>
         <p>${service.description}</p>
         <a href="services.html" class="btn btn-secondary btn-sm">Learn More →</a>

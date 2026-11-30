@@ -67,8 +67,8 @@ function renderServices(services) {
   // Buat card HTML untuk setiap service dan gabungkan
   grid.innerHTML = services.map(service => `
     <article class="service-full-card" data-category="${service.category}" aria-label="${service.name}">
-      <div class="service-card-thumb" aria-hidden="true">
-        <span style="font-size:3.5rem;">${service.icon}</span>
+      <div class="service-card-thumb">
+        <img src="${service.image}" alt="${service.name}" loading="lazy" />
       </div>
       <div class="service-card-body">
         <h4>${service.name}</h4>
